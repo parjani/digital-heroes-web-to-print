@@ -1,0 +1,25 @@
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+client/.env
+client/.env.*
+!client/.env.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# Build files
+client/dist/
+server/dist/
+
+# Logs and temporary files
+*.log
+server/test-output/
+server/test-assets/
